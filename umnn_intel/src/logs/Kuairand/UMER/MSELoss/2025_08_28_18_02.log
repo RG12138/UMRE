@@ -1,0 +1,36 @@
+2025-08-28 18:02:08,115 - INFO - ==================================================
+2025-08-28 18:02:08,115 - INFO - Training Configuration:
+2025-08-28 18:02:08,115 - INFO - Device           : cuda
+2025-08-28 18:02:08,115 - INFO - Dataset          : Kuairand
+2025-08-28 18:02:08,115 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-08-28 18:02:08,115 - INFO - Model            : UMER
+2025-08-28 18:02:08,115 - INFO - Loss Function    : MSELoss
+2025-08-28 18:02:08,115 - INFO - Batch Size       : 1
+2025-08-28 18:02:08,116 - INFO - Learning Rate    : 0.001
+2025-08-28 18:02:08,116 - INFO - Weight Decay     : 3e-05
+2025-08-28 18:02:08,116 - INFO - Epochs           : 100
+2025-08-28 18:02:08,116 - INFO - Patience         : 10
+2025-08-28 18:02:08,116 - INFO - Save Path        : checkpoint/Kuairand/UMER/MSELoss/2025-08-28-18-02/best_model.pth
+2025-08-28 18:02:08,116 - INFO - Log File         : ./logs/Kuairand/UMER/MSELoss/2025_08_28_18_02.log
+2025-08-28 18:02:08,116 - INFO - UMNN transformed         : True
+2025-08-28 18:02:08,116 - INFO - ==================================================
+2025-08-28 18:02:21,343 - INFO - 
+=== Epoch [1/100] ===
+2025-08-28 18:02:47,540 - INFO - ==================================================
+2025-08-28 18:02:47,540 - INFO - Training Configuration:
+2025-08-28 18:02:47,540 - INFO - Device           : cuda
+2025-08-28 18:02:47,540 - INFO - Dataset          : Kuairand
+2025-08-28 18:02:47,540 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-08-28 18:02:47,540 - INFO - Model            : UMER
+2025-08-28 18:02:47,540 - INFO - Loss Function    : MSELoss
+2025-08-28 18:02:47,540 - INFO - Batch Size       : 1
+2025-08-28 18:02:47,540 - INFO - Learning Rate    : 0.001
+2025-08-28 18:02:47,540 - INFO - Weight Decay     : 3e-05
+2025-08-28 18:02:47,540 - INFO - Epochs           : 100
+2025-08-28 18:02:47,540 - INFO - Patience         : 10
+2025-08-28 18:02:47,540 - INFO - Save Path        : checkpoint/Kuairand/UMER/MSELoss/2025-08-28-18-02/best_model.pth
+2025-08-28 18:02:47,540 - INFO - Log File         : ./logs/Kuairand/UMER/MSELoss/2025_08_28_18_02.log
+2025-08-28 18:02:47,540 - INFO - UMNN transformed         : True
+2025-08-28 18:02:47,540 - INFO - ==================================================
+2025-08-28 18:03:00,728 - INFO - 
+=== Epoch [1/100] ===

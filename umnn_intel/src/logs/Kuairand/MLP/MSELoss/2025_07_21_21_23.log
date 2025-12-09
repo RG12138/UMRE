@@ -1,0 +1,31 @@
+2025-07-21 21:23:28,941 - INFO - ==================================================
+2025-07-21 21:23:28,941 - INFO - Training Configuration:
+2025-07-21 21:23:28,941 - INFO - Device           : cuda
+2025-07-21 21:23:28,941 - INFO - Dataset          : Kuairand
+2025-07-21 21:23:28,941 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-07-21 21:23:28,941 - INFO - Model            : MLP
+2025-07-21 21:23:28,941 - INFO - Loss Function    : MSELoss
+2025-07-21 21:23:28,941 - INFO - Batch Size       : 512
+2025-07-21 21:23:28,941 - INFO - Learning Rate    : 0.001
+2025-07-21 21:23:28,941 - INFO - Weight Decay     : 3e-05
+2025-07-21 21:23:28,942 - INFO - Epochs           : 100
+2025-07-21 21:23:28,942 - INFO - Patience         : 10
+2025-07-21 21:23:28,942 - INFO - Save Path        : checkpoint/Kuairand/MLP/MSELoss/2025-07-21-21-23/best_model.pth
+2025-07-21 21:23:28,942 - INFO - Log File         : ./logs/Kuairand/MLP/MSELoss/2025_07_21_21_23.log
+2025-07-21 21:23:28,942 - INFO - UMNN transformed         : True
+2025-07-21 21:23:28,942 - INFO - ==================================================
+2025-07-21 21:23:38,231 - INFO - 
+=== Epoch [1/100] ===
+2025-07-21 21:23:52,380 - INFO - [Epoch 1] Training Loss: 6.3370 UMNN Loss: 0.0732
+2025-07-21 21:24:00,064 - INFO - Validation Loss: 6.4809
+2025-07-21 21:24:00,064 - INFO - Overall AUC: 0.5235 | HR@3: 0.3124, NDCG@3: 0.1829 | HR@5: 0.3724, NDCG@5: 0.1921 | HR@10: 0.4756, NDCG@10: 0.2118
+2025-07-21 21:24:00,064 - INFO - Per-Task Averages:
+2025-07-21 21:24:00,064 - INFO - click      | AUC: 0.5666 | HR@3: 0.8410, NDCG@3: 0.5309 | HR@5: 0.9135, NDCG@5: 0.5375 | HR@10: 0.9739, NDCG@10: 0.5398
+2025-07-21 21:24:00,064 - INFO - like       | AUC: 0.4989 | HR@3: 0.1400, NDCG@3: 0.0746 | HR@5: 0.2199, NDCG@5: 0.0876 | HR@10: 0.3287, NDCG@10: 0.1101
+2025-07-21 21:24:00,064 - INFO - follow     | AUC: 0.4940 | HR@3: 0.0188, NDCG@3: 0.0092 | HR@5: 0.0496, NDCG@5: 0.0207 | HR@10: 0.1999, NDCG@10: 0.0607
+2025-07-21 21:24:00,064 - INFO - comment    | AUC: 0.4794 | HR@3: 0.0727, NDCG@3: 0.0321 | HR@5: 0.1336, NDCG@5: 0.0440 | HR@10: 0.2125, NDCG@10: 0.0617
+2025-07-21 21:24:00,064 - INFO - forward    | AUC: 0.5579 | HR@3: 0.0566, NDCG@3: 0.0366 | HR@5: 0.0732, NDCG@5: 0.0434 | HR@10: 0.1890, NDCG@10: 0.0756
+2025-07-21 21:24:00,064 - INFO - long_view  | AUC: 0.5440 | HR@3: 0.7451, NDCG@3: 0.4141 | HR@5: 0.8447, NDCG@5: 0.4192 | HR@10: 0.9498, NDCG@10: 0.4229
+2025-07-21 21:24:00,641 - INFO - ✅ Best model updated and saved at epoch 1.
+2025-07-21 21:24:00,642 - INFO - 
+=== Epoch [2/100] ===

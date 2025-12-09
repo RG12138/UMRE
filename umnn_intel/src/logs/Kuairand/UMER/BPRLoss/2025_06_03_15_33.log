@@ -1,0 +1,24 @@
+2025-06-03 15:33:23,412 - INFO - ==================================================
+2025-06-03 15:33:23,412 - INFO - Training Configuration:
+2025-06-03 15:33:23,413 - INFO - Device           : cuda
+2025-06-03 15:33:23,413 - INFO - Dataset          : Kuairand
+2025-06-03 15:33:23,413 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-06-03 15:33:23,413 - INFO - Model            : UMER
+2025-06-03 15:33:23,413 - INFO - Loss Function    : BPRLoss
+2025-06-03 15:33:23,413 - INFO - Batch Size       : 512
+2025-06-03 15:33:23,413 - INFO - Learning Rate    : 0.001
+2025-06-03 15:33:23,413 - INFO - Weight Decay     : 3e-05
+2025-06-03 15:33:23,413 - INFO - Epochs           : 100
+2025-06-03 15:33:23,413 - INFO - Patience         : 10
+2025-06-03 15:33:23,413 - INFO - Save Path        : checkpoint/Kuairand/UMER/BPRLoss/2025-06-03-15-33/best_model.pth
+2025-06-03 15:33:23,413 - INFO - Log File         : ./logs/Kuairand/UMER/BPRLoss/2025_06_03_15_33.log
+2025-06-03 15:33:23,413 - INFO - ==================================================
+2025-06-03 15:34:09,879 - INFO - ✅ Test evaluate Loss: 0.6067
+2025-06-03 15:34:09,879 - INFO - ✅ Test Overall AUC: 0.5852 | HR@3: 0.3723, NDCG@3: 0.2433 | HR@5: 0.4292, NDCG@5: 0.2526 | HR@10: 0.5375, NDCG@10: 0.2767
+2025-06-03 15:34:09,879 - INFO - Per-Task Averages:
+2025-06-03 15:34:09,879 - INFO - ✅ Test click      | AUC: 0.6390 | HR@3: 0.8981, NDCG@3: 0.6465 | HR@5: 0.9609, NDCG@5: 0.6435 | HR@10: 0.9893, NDCG@10: 0.6328
+2025-06-03 15:34:09,879 - INFO - ✅ Test like       | AUC: 0.5886 | HR@3: 0.2443, NDCG@3: 0.1269 | HR@5: 0.3172, NDCG@5: 0.1387 | HR@10: 0.4601, NDCG@10: 0.1760
+2025-06-03 15:34:09,879 - INFO - ✅ Test follow     | AUC: 0.5905 | HR@3: 0.1347, NDCG@3: 0.0570 | HR@5: 0.1681, NDCG@5: 0.0851 | HR@10: 0.3246, NDCG@10: 0.1350
+2025-06-03 15:34:09,879 - INFO - ✅ Test comment    | AUC: 0.5682 | HR@3: 0.0671, NDCG@3: 0.0346 | HR@5: 0.1170, NDCG@5: 0.0474 | HR@10: 0.2714, NDCG@10: 0.0915
+2025-06-03 15:34:09,879 - INFO - ✅ Test forward    | AUC: 0.4885 | HR@3: 0.0461, NDCG@3: 0.0297 | HR@5: 0.0846, NDCG@5: 0.0426 | HR@10: 0.2007, NDCG@10: 0.0783
+2025-06-03 15:34:09,879 - INFO - ✅ Test long_view  | AUC: 0.6364 | HR@3: 0.8435, NDCG@3: 0.5652 | HR@5: 0.9275, NDCG@5: 0.5585 | HR@10: 0.9788, NDCG@10: 0.5468

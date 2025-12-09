@@ -1,0 +1,16 @@
+2025-07-24 14:11:51,765 - INFO - ==================================================
+2025-07-24 14:11:51,765 - INFO - Training Configuration:
+2025-07-24 14:11:51,765 - INFO - Device           : cuda
+2025-07-24 14:11:51,765 - INFO - Dataset          : Tenrec
+2025-07-24 14:11:51,765 - INFO - Data Path        : /home/xuzhengrui/data/Tenrec/data
+2025-07-24 14:11:51,765 - INFO - Model            : UMER
+2025-07-24 14:11:51,766 - INFO - Loss Function    : AdaptiveMSELoss
+2025-07-24 14:11:51,766 - INFO - Batch Size       : 512
+2025-07-24 14:11:51,766 - INFO - Learning Rate    : 0.001
+2025-07-24 14:11:51,766 - INFO - Weight Decay     : 3e-05
+2025-07-24 14:11:51,766 - INFO - Epochs           : 100
+2025-07-24 14:11:51,766 - INFO - Patience         : 10
+2025-07-24 14:11:51,766 - INFO - Save Path        : checkpoint/Tenrec/UMER/AdaptiveMSELoss/2025-07-24-14-11/best_model.pth
+2025-07-24 14:11:51,766 - INFO - Log File         : ./logs/Tenrec/UMER/AdaptiveMSELoss/2025_07_24_14_11.log
+2025-07-24 14:11:51,766 - INFO - UMNN transformed         : True
+2025-07-24 14:11:51,766 - INFO - ==================================================

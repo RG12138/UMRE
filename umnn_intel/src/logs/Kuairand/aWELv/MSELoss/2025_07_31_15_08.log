@@ -1,0 +1,16 @@
+2025-07-31 15:08:38,483 - INFO - ==================================================
+2025-07-31 15:08:38,483 - INFO - Training Configuration:
+2025-07-31 15:08:38,483 - INFO - Device           : cuda
+2025-07-31 15:08:38,483 - INFO - Dataset          : Kuairand
+2025-07-31 15:08:38,484 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-07-31 15:08:38,484 - INFO - Model            : aWELv
+2025-07-31 15:08:38,484 - INFO - Loss Function    : MSELoss
+2025-07-31 15:08:38,484 - INFO - Batch Size       : 512
+2025-07-31 15:08:38,484 - INFO - Learning Rate    : 0.001
+2025-07-31 15:08:38,484 - INFO - Weight Decay     : 3e-05
+2025-07-31 15:08:38,484 - INFO - Epochs           : 100
+2025-07-31 15:08:38,484 - INFO - Patience         : 10
+2025-07-31 15:08:38,484 - INFO - Save Path        : checkpoint/Kuairand/aWELv/MSELoss/2025-07-31-15-08/best_model.pth
+2025-07-31 15:08:38,484 - INFO - Log File         : ./logs/Kuairand/aWELv/MSELoss/2025_07_31_15_08.log
+2025-07-31 15:08:38,484 - INFO - UMNN transformed         : False
+2025-07-31 15:08:38,484 - INFO - ==================================================

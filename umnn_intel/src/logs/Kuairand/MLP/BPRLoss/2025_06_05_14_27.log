@@ -1,0 +1,36 @@
+2025-06-05 14:27:15,892 - INFO - ==================================================
+2025-06-05 14:27:15,892 - INFO - Training Configuration:
+2025-06-05 14:27:15,892 - INFO - Device           : cuda
+2025-06-05 14:27:15,892 - INFO - Dataset          : Kuairand
+2025-06-05 14:27:15,892 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-06-05 14:27:15,892 - INFO - Model            : MLP
+2025-06-05 14:27:15,892 - INFO - Loss Function    : BPRLoss
+2025-06-05 14:27:15,892 - INFO - Batch Size       : 512
+2025-06-05 14:27:15,893 - INFO - Learning Rate    : 0.001
+2025-06-05 14:27:15,893 - INFO - Weight Decay     : 3e-05
+2025-06-05 14:27:15,893 - INFO - Epochs           : 100
+2025-06-05 14:27:15,893 - INFO - Patience         : 10
+2025-06-05 14:27:15,893 - INFO - Save Path        : checkpoint/Kuairand/MLP/BPRLoss/2025-06-05-14-27/best_model.pth
+2025-06-05 14:27:15,893 - INFO - Log File         : ./logs/Kuairand/MLP/BPRLoss/2025_06_05_14_27.log
+2025-06-05 14:27:15,893 - INFO - UMNN transformed         : True
+2025-06-05 14:27:15,893 - INFO - ==================================================
+2025-06-05 14:27:22,431 - INFO - 
+=== Epoch [1/100] ===
+2025-06-05 14:27:57,472 - INFO - ==================================================
+2025-06-05 14:27:57,472 - INFO - Training Configuration:
+2025-06-05 14:27:57,472 - INFO - Device           : cuda
+2025-06-05 14:27:57,472 - INFO - Dataset          : Kuairand
+2025-06-05 14:27:57,472 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-06-05 14:27:57,472 - INFO - Model            : MLP
+2025-06-05 14:27:57,472 - INFO - Loss Function    : BPRLoss
+2025-06-05 14:27:57,472 - INFO - Batch Size       : 512
+2025-06-05 14:27:57,472 - INFO - Learning Rate    : 0.001
+2025-06-05 14:27:57,472 - INFO - Weight Decay     : 3e-05
+2025-06-05 14:27:57,472 - INFO - Epochs           : 100
+2025-06-05 14:27:57,472 - INFO - Patience         : 10
+2025-06-05 14:27:57,472 - INFO - Save Path        : checkpoint/Kuairand/MLP/BPRLoss/2025-06-05-14-27/best_model.pth
+2025-06-05 14:27:57,472 - INFO - Log File         : ./logs/Kuairand/MLP/BPRLoss/2025_06_05_14_27.log
+2025-06-05 14:27:57,472 - INFO - UMNN transformed         : True
+2025-06-05 14:27:57,472 - INFO - ==================================================
+2025-06-05 14:28:03,514 - INFO - 
+=== Epoch [1/100] ===

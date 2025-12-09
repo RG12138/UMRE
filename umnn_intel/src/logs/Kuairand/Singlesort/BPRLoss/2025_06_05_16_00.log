@@ -1,0 +1,41 @@
+2025-06-05 16:00:07,522 - INFO - ==================================================
+2025-06-05 16:00:07,522 - INFO - Training Configuration:
+2025-06-05 16:00:07,522 - INFO - Device           : cuda
+2025-06-05 16:00:07,522 - INFO - Dataset          : Kuairand
+2025-06-05 16:00:07,522 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-06-05 16:00:07,522 - INFO - Model            : Singlesort
+2025-06-05 16:00:07,522 - INFO - Loss Function    : BPRLoss
+2025-06-05 16:00:07,522 - INFO - Batch Size       : 512
+2025-06-05 16:00:07,522 - INFO - Learning Rate    : 0.001
+2025-06-05 16:00:07,522 - INFO - Weight Decay     : 3e-05
+2025-06-05 16:00:07,522 - INFO - Epochs           : 100
+2025-06-05 16:00:07,522 - INFO - Patience         : 10
+2025-06-05 16:00:07,522 - INFO - Save Path        : checkpoint/Kuairand/Singlesort/BPRLoss/2025-06-05-16-00/best_model.pth
+2025-06-05 16:00:07,522 - INFO - Log File         : ./logs/Kuairand/Singlesort/BPRLoss/2025_06_05_16_00.log
+2025-06-05 16:00:07,522 - INFO - UMNN transformed         : True
+2025-06-05 16:00:07,522 - INFO - ==================================================
+2025-06-05 16:00:48,183 - INFO - ==================================================
+2025-06-05 16:00:48,183 - INFO - Training Configuration:
+2025-06-05 16:00:48,183 - INFO - Device           : cuda
+2025-06-05 16:00:48,183 - INFO - Dataset          : Kuairand
+2025-06-05 16:00:48,183 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-06-05 16:00:48,183 - INFO - Model            : Singlesort
+2025-06-05 16:00:48,183 - INFO - Loss Function    : BPRLoss
+2025-06-05 16:00:48,183 - INFO - Batch Size       : 512
+2025-06-05 16:00:48,183 - INFO - Learning Rate    : 0.001
+2025-06-05 16:00:48,183 - INFO - Weight Decay     : 3e-05
+2025-06-05 16:00:48,184 - INFO - Epochs           : 100
+2025-06-05 16:00:48,184 - INFO - Patience         : 10
+2025-06-05 16:00:48,184 - INFO - Save Path        : checkpoint/Kuairand/Singlesort/BPRLoss/2025-06-05-16-00/best_model.pth
+2025-06-05 16:00:48,184 - INFO - Log File         : ./logs/Kuairand/Singlesort/BPRLoss/2025_06_05_16_00.log
+2025-06-05 16:00:48,184 - INFO - UMNN transformed         : True
+2025-06-05 16:00:48,184 - INFO - ==================================================
+2025-06-05 16:01:05,994 - INFO - ✅ Test evaluate Loss: 0.6935
+2025-06-05 16:01:05,994 - INFO - ✅ Test Overall AUC: 0.5498 | HR@3: 0.3207, NDCG@3: 0.1815 | HR@5: 0.3959, NDCG@5: 0.1928 | HR@10: 0.5309, NDCG@10: 0.2219
+2025-06-05 16:01:05,994 - INFO - Per-Task Averages:
+2025-06-05 16:01:05,994 - INFO - ✅ Test click      | AUC: 0.5529 | HR@3: 0.8027, NDCG@3: 0.4908 | HR@5: 0.9028, NDCG@5: 0.4962 | HR@10: 0.9699, NDCG@10: 0.5033
+2025-06-05 16:01:05,994 - INFO - ✅ Test like       | AUC: 0.5578 | HR@3: 0.1760, NDCG@3: 0.0841 | HR@5: 0.2520, NDCG@5: 0.0989 | HR@10: 0.4287, NDCG@10: 0.1365
+2025-06-05 16:01:05,994 - INFO - ✅ Test follow     | AUC: 0.5800 | HR@3: 0.0746, NDCG@3: 0.0435 | HR@5: 0.0936, NDCG@5: 0.0494 | HR@10: 0.3287, NDCG@10: 0.1094
+2025-06-05 16:01:05,995 - INFO - ✅ Test comment    | AUC: 0.5487 | HR@3: 0.0742, NDCG@3: 0.0378 | HR@5: 0.1303, NDCG@5: 0.0520 | HR@10: 0.2308, NDCG@10: 0.0780
+2025-06-05 16:01:05,995 - INFO - ✅ Test forward    | AUC: 0.5220 | HR@3: 0.1046, NDCG@3: 0.0580 | HR@5: 0.1739, NDCG@5: 0.0819 | HR@10: 0.2870, NDCG@10: 0.1164
+2025-06-05 16:01:05,995 - INFO - ✅ Test long_view  | AUC: 0.5376 | HR@3: 0.6920, NDCG@3: 0.3746 | HR@5: 0.8230, NDCG@5: 0.3783 | HR@10: 0.9405, NDCG@10: 0.3880

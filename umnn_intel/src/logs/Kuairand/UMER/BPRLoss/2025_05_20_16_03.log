@@ -1,0 +1,27 @@
+2025-05-20 16:03:35,450 - INFO - ==================================================
+2025-05-20 16:03:35,451 - INFO - Training Configuration:
+2025-05-20 16:03:35,451 - INFO - Device           : cuda
+2025-05-20 16:03:35,451 - INFO - Dataset          : Kuairand
+2025-05-20 16:03:35,451 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-05-20 16:03:35,451 - INFO - Model            : UMER
+2025-05-20 16:03:35,451 - INFO - Loss Function    : BPRLoss
+2025-05-20 16:03:35,451 - INFO - Batch Size       : 512
+2025-05-20 16:03:35,451 - INFO - Learning Rate    : 0.01
+2025-05-20 16:03:35,451 - INFO - Weight Decay     : 0.001
+2025-05-20 16:03:35,451 - INFO - Epochs           : 50
+2025-05-20 16:03:35,451 - INFO - Patience         : 5
+2025-05-20 16:03:35,451 - INFO - Save Path        : ./checkpoint/Kuairand/UMER
+2025-05-20 16:03:35,451 - INFO - Log File         : ./logs/Kuairand/UMER/BPRLoss/2025_05_20_16_03.log
+2025-05-20 16:03:35,451 - INFO - ==================================================
+2025-05-20 16:03:58,167 - INFO - ✅ Test evaluate Loss: 0.6923
+2025-05-20 16:03:58,167 - INFO - ✅ Test AUC: 0.4791, HR@10: 0.4359, NDCG@10: 0.1771
+2025-05-20 16:03:58,167 - INFO - Per-Task Averages:
+2025-05-20 16:03:58,167 - INFO - ✅ Test click      | AUC: 0.5237 | HR@10: 0.9284 | NDCG@10: 0.4386
+2025-05-20 16:03:58,167 - INFO - ✅ Test like       | AUC: 0.4326 | HR@10: 0.3068 | NDCG@10: 0.0917
+2025-05-20 16:03:58,167 - INFO - ✅ Test follow     | AUC: 0.4358 | HR@10: 0.1375 | NDCG@10: 0.0471
+2025-05-20 16:03:58,167 - INFO - ✅ Test comment    | AUC: 0.5151 | HR@10: 0.2059 | NDCG@10: 0.0705
+2025-05-20 16:03:58,167 - INFO - ✅ Test forward    | AUC: 0.4328 | HR@10: 0.1752 | NDCG@10: 0.0864
+2025-05-20 16:03:58,168 - INFO - ✅ Test long_view  | AUC: 0.5344 | HR@10: 0.8616 | NDCG@10: 0.3283
+2025-05-20 16:03:58,169 - INFO - 
+=== Epoch [1/50] ===
+2025-05-20 16:04:01,716 - INFO - [Epoch 1] Training Loss: 0.6425

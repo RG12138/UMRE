@@ -1,0 +1,32 @@
+2025-06-05 14:24:40,107 - INFO - ==================================================
+2025-06-05 14:24:40,107 - INFO - Training Configuration:
+2025-06-05 14:24:40,107 - INFO - Device           : cuda
+2025-06-05 14:24:40,107 - INFO - Dataset          : Kuairand
+2025-06-05 14:24:40,107 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-06-05 14:24:40,107 - INFO - Model            : MLP
+2025-06-05 14:24:40,107 - INFO - Loss Function    : MSELoss
+2025-06-05 14:24:40,108 - INFO - Batch Size       : 512
+2025-06-05 14:24:40,108 - INFO - Learning Rate    : 0.001
+2025-06-05 14:24:40,108 - INFO - Weight Decay     : 3e-05
+2025-06-05 14:24:40,108 - INFO - Epochs           : 100
+2025-06-05 14:24:40,108 - INFO - Patience         : 10
+2025-06-05 14:24:40,108 - INFO - Save Path        : checkpoint/Kuairand/MLP/MSELoss/2025-06-05-14-24/best_model.pth
+2025-06-05 14:24:40,108 - INFO - Log File         : ./logs/Kuairand/MLP/MSELoss/2025_06_05_14_24.log
+2025-06-05 14:24:40,108 - INFO - UMNN transformed         : False
+2025-06-05 14:24:40,108 - INFO - ==================================================
+2025-06-05 14:24:43,520 - INFO - ==================================================
+2025-06-05 14:24:43,520 - INFO - Training Configuration:
+2025-06-05 14:24:43,520 - INFO - Device           : cuda
+2025-06-05 14:24:43,520 - INFO - Dataset          : Kuairand
+2025-06-05 14:24:43,520 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-06-05 14:24:43,520 - INFO - Model            : MLP
+2025-06-05 14:24:43,520 - INFO - Loss Function    : MSELoss
+2025-06-05 14:24:43,520 - INFO - Batch Size       : 512
+2025-06-05 14:24:43,521 - INFO - Learning Rate    : 0.001
+2025-06-05 14:24:43,521 - INFO - Weight Decay     : 3e-05
+2025-06-05 14:24:43,521 - INFO - Epochs           : 100
+2025-06-05 14:24:43,521 - INFO - Patience         : 10
+2025-06-05 14:24:43,521 - INFO - Save Path        : checkpoint/Kuairand/MLP/MSELoss/2025-06-05-14-24/best_model.pth
+2025-06-05 14:24:43,521 - INFO - Log File         : ./logs/Kuairand/MLP/MSELoss/2025_06_05_14_24.log
+2025-06-05 14:24:43,521 - INFO - UMNN transformed         : True
+2025-06-05 14:24:43,521 - INFO - ==================================================

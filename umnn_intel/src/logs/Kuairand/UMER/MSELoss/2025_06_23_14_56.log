@@ -1,0 +1,32 @@
+2025-06-23 14:56:15,359 - INFO - ==================================================
+2025-06-23 14:56:15,359 - INFO - Training Configuration:
+2025-06-23 14:56:15,359 - INFO - Device           : cuda
+2025-06-23 14:56:15,359 - INFO - Dataset          : Kuairand
+2025-06-23 14:56:15,359 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-06-23 14:56:15,359 - INFO - Model            : UMER
+2025-06-23 14:56:15,359 - INFO - Loss Function    : MSELoss
+2025-06-23 14:56:15,359 - INFO - Batch Size       : 512
+2025-06-23 14:56:15,359 - INFO - Learning Rate    : 0.001
+2025-06-23 14:56:15,359 - INFO - Weight Decay     : 3e-05
+2025-06-23 14:56:15,359 - INFO - Epochs           : 100
+2025-06-23 14:56:15,359 - INFO - Patience         : 10
+2025-06-23 14:56:15,359 - INFO - Save Path        : checkpoint/Kuairand/UMER/MSELoss/2025-06-23-14-56/best_model.pth
+2025-06-23 14:56:15,359 - INFO - Log File         : ./logs/Kuairand/UMER/MSELoss/2025_06_23_14_56.log
+2025-06-23 14:56:15,359 - INFO - UMNN transformed         : True
+2025-06-23 14:56:15,359 - INFO - ==================================================
+2025-06-23 14:56:52,315 - INFO - ==================================================
+2025-06-23 14:56:52,315 - INFO - Training Configuration:
+2025-06-23 14:56:52,315 - INFO - Device           : cuda
+2025-06-23 14:56:52,315 - INFO - Dataset          : Kuairand
+2025-06-23 14:56:52,315 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-06-23 14:56:52,315 - INFO - Model            : UMER
+2025-06-23 14:56:52,315 - INFO - Loss Function    : MSELoss
+2025-06-23 14:56:52,315 - INFO - Batch Size       : 512
+2025-06-23 14:56:52,315 - INFO - Learning Rate    : 0.001
+2025-06-23 14:56:52,316 - INFO - Weight Decay     : 3e-05
+2025-06-23 14:56:52,316 - INFO - Epochs           : 100
+2025-06-23 14:56:52,316 - INFO - Patience         : 10
+2025-06-23 14:56:52,316 - INFO - Save Path        : checkpoint/Kuairand/UMER/MSELoss/2025-06-23-14-56/best_model.pth
+2025-06-23 14:56:52,316 - INFO - Log File         : ./logs/Kuairand/UMER/MSELoss/2025_06_23_14_56.log
+2025-06-23 14:56:52,316 - INFO - UMNN transformed         : True
+2025-06-23 14:56:52,316 - INFO - ==================================================

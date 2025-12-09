@@ -1,0 +1,18 @@
+2025-07-24 15:02:26,056 - INFO - ==================================================
+2025-07-24 15:02:26,056 - INFO - Training Configuration:
+2025-07-24 15:02:26,056 - INFO - Device           : cuda
+2025-07-24 15:02:26,056 - INFO - Dataset          : Tenrec
+2025-07-24 15:02:26,056 - INFO - Data Path        : /home/xuzhengrui/data/Tenrec/data
+2025-07-24 15:02:26,056 - INFO - Model            : LR
+2025-07-24 15:02:26,056 - INFO - Loss Function    : MSELoss
+2025-07-24 15:02:26,056 - INFO - Batch Size       : 512
+2025-07-24 15:02:26,056 - INFO - Learning Rate    : 0.001
+2025-07-24 15:02:26,056 - INFO - Weight Decay     : 3e-05
+2025-07-24 15:02:26,056 - INFO - Epochs           : 100
+2025-07-24 15:02:26,056 - INFO - Patience         : 10
+2025-07-24 15:02:26,056 - INFO - Save Path        : checkpoint/Tenrec/LR/MSELoss/2025-07-24-15-02/best_model.pth
+2025-07-24 15:02:26,056 - INFO - Log File         : ./logs/Tenrec/LR/MSELoss/2025_07_24_15_02.log
+2025-07-24 15:02:26,056 - INFO - UMNN transformed         : False
+2025-07-24 15:02:26,056 - INFO - ==================================================
+2025-07-24 15:03:00,415 - INFO - 
+=== Epoch [1/100] ===

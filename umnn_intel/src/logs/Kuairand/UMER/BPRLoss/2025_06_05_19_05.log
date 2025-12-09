@@ -1,0 +1,32 @@
+2025-06-05 19:05:06,314 - INFO - ==================================================
+2025-06-05 19:05:06,314 - INFO - Training Configuration:
+2025-06-05 19:05:06,314 - INFO - Device           : cuda
+2025-06-05 19:05:06,314 - INFO - Dataset          : Kuairand
+2025-06-05 19:05:06,314 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-06-05 19:05:06,314 - INFO - Model            : UMER
+2025-06-05 19:05:06,314 - INFO - Loss Function    : BPRLoss
+2025-06-05 19:05:06,314 - INFO - Batch Size       : 512
+2025-06-05 19:05:06,314 - INFO - Learning Rate    : 0.001
+2025-06-05 19:05:06,314 - INFO - Weight Decay     : 3e-05
+2025-06-05 19:05:06,314 - INFO - Epochs           : 100
+2025-06-05 19:05:06,314 - INFO - Patience         : 10
+2025-06-05 19:05:06,314 - INFO - Save Path        : checkpoint/Kuairand/UMER/BPRLoss/2025-06-05-19-05/best_model.pth
+2025-06-05 19:05:06,314 - INFO - Log File         : ./logs/Kuairand/UMER/BPRLoss/2025_06_05_19_05.log
+2025-06-05 19:05:06,314 - INFO - UMNN transformed         : True
+2025-06-05 19:05:06,314 - INFO - ==================================================
+2025-06-05 19:05:50,071 - INFO - ==================================================
+2025-06-05 19:05:50,071 - INFO - Training Configuration:
+2025-06-05 19:05:50,072 - INFO - Device           : cuda
+2025-06-05 19:05:50,072 - INFO - Dataset          : Kuairand
+2025-06-05 19:05:50,072 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-06-05 19:05:50,072 - INFO - Model            : UMER
+2025-06-05 19:05:50,072 - INFO - Loss Function    : BPRLoss
+2025-06-05 19:05:50,072 - INFO - Batch Size       : 512
+2025-06-05 19:05:50,072 - INFO - Learning Rate    : 0.001
+2025-06-05 19:05:50,072 - INFO - Weight Decay     : 3e-05
+2025-06-05 19:05:50,072 - INFO - Epochs           : 100
+2025-06-05 19:05:50,072 - INFO - Patience         : 10
+2025-06-05 19:05:50,072 - INFO - Save Path        : checkpoint/Kuairand/UMER/BPRLoss/2025-06-05-19-05/best_model.pth
+2025-06-05 19:05:50,072 - INFO - Log File         : ./logs/Kuairand/UMER/BPRLoss/2025_06_05_19_05.log
+2025-06-05 19:05:50,072 - INFO - UMNN transformed         : True
+2025-06-05 19:05:50,072 - INFO - ==================================================

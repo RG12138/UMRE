@@ -1,0 +1,208 @@
+2025-05-20 17:03:45,063 - INFO - ==================================================
+2025-05-20 17:03:45,063 - INFO - Training Configuration:
+2025-05-20 17:03:45,063 - INFO - Device           : cuda
+2025-05-20 17:03:45,063 - INFO - Dataset          : Kuairand
+2025-05-20 17:03:45,063 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-05-20 17:03:45,063 - INFO - Model            : MLP
+2025-05-20 17:03:45,063 - INFO - Loss Function    : MSELoss
+2025-05-20 17:03:45,064 - INFO - Batch Size       : 512
+2025-05-20 17:03:45,064 - INFO - Learning Rate    : 0.01
+2025-05-20 17:03:45,064 - INFO - Weight Decay     : 0.001
+2025-05-20 17:03:45,064 - INFO - Epochs           : 50
+2025-05-20 17:03:45,064 - INFO - Patience         : 5
+2025-05-20 17:03:45,064 - INFO - Save Path        : ./checkpoint/Kuairand/MLP/MSELoss
+2025-05-20 17:03:45,064 - INFO - Log File         : ./logs/Kuairand/MLP/MSELoss/2025_05_20_17_03.log
+2025-05-20 17:03:45,064 - INFO - ==================================================
+2025-05-20 17:03:51,864 - INFO - 
+=== Epoch [1/50] ===
+2025-05-20 17:03:53,197 - INFO - [Epoch 1] Training Loss: 2.2036
+2025-05-20 17:03:58,451 - INFO - Validation Loss: 2.2424
+2025-05-20 17:03:58,452 - INFO - Overall AUC: 0.5818, HR@3: 0.3322, NDCG@3: 0.1907
+2025-05-20 17:03:58,452 - INFO - Per-Task Averages:
+2025-05-20 17:03:58,452 - INFO - click      | AUC: 0.5988 | HR@3: 0.8068 | NDCG@3: 0.4987
+2025-05-20 17:03:58,452 - INFO - like       | AUC: 0.6134 | HR@3: 0.2540 | NDCG@3: 0.1446
+2025-05-20 17:03:58,452 - INFO - follow     | AUC: 0.5340 | HR@3: 0.0501 | NDCG@3: 0.0333
+2025-05-20 17:03:58,452 - INFO - comment    | AUC: 0.5729 | HR@3: 0.1171 | NDCG@3: 0.0561
+2025-05-20 17:03:58,452 - INFO - forward    | AUC: 0.5669 | HR@3: 0.0758 | NDCG@3: 0.0348
+2025-05-20 17:03:58,452 - INFO - long_view  | AUC: 0.6049 | HR@3: 0.6897 | NDCG@3: 0.3768
+2025-05-20 17:03:58,467 - INFO - ✅ Best model updated and saved at epoch 1.
+2025-05-20 17:03:58,467 - INFO - 
+=== Epoch [2/50] ===
+2025-05-20 17:03:59,963 - INFO - [Epoch 2] Training Loss: 2.1474
+2025-05-20 17:04:05,195 - INFO - Validation Loss: 2.2169
+2025-05-20 17:04:05,195 - INFO - Overall AUC: 0.5808, HR@3: 0.3270, NDCG@3: 0.1869
+2025-05-20 17:04:05,195 - INFO - Per-Task Averages:
+2025-05-20 17:04:05,195 - INFO - click      | AUC: 0.5998 | HR@3: 0.8152 | NDCG@3: 0.5026
+2025-05-20 17:04:05,195 - INFO - like       | AUC: 0.6104 | HR@3: 0.2378 | NDCG@3: 0.1291
+2025-05-20 17:04:05,195 - INFO - follow     | AUC: 0.5337 | HR@3: 0.0382 | NDCG@3: 0.0244
+2025-05-20 17:04:05,195 - INFO - comment    | AUC: 0.5649 | HR@3: 0.0981 | NDCG@3: 0.0489
+2025-05-20 17:04:05,195 - INFO - forward    | AUC: 0.5697 | HR@3: 0.0688 | NDCG@3: 0.0327
+2025-05-20 17:04:05,195 - INFO - long_view  | AUC: 0.6066 | HR@3: 0.7040 | NDCG@3: 0.3839
+2025-05-20 17:04:05,203 - INFO - ✅ Best model updated and saved at epoch 2.
+2025-05-20 17:04:05,203 - INFO - 
+=== Epoch [3/50] ===
+2025-05-20 17:04:06,507 - INFO - [Epoch 3] Training Loss: 2.1309
+2025-05-20 17:04:11,737 - INFO - Validation Loss: 2.2156
+2025-05-20 17:04:11,737 - INFO - Overall AUC: 0.5799, HR@3: 0.3328, NDCG@3: 0.1944
+2025-05-20 17:04:11,737 - INFO - Per-Task Averages:
+2025-05-20 17:04:11,737 - INFO - click      | AUC: 0.6055 | HR@3: 0.8181 | NDCG@3: 0.5180
+2025-05-20 17:04:11,737 - INFO - like       | AUC: 0.6008 | HR@3: 0.2328 | NDCG@3: 0.1223
+2025-05-20 17:04:11,737 - INFO - follow     | AUC: 0.5261 | HR@3: 0.0312 | NDCG@3: 0.0225
+2025-05-20 17:04:11,737 - INFO - comment    | AUC: 0.5565 | HR@3: 0.1188 | NDCG@3: 0.0590
+2025-05-20 17:04:11,737 - INFO - forward    | AUC: 0.5763 | HR@3: 0.0758 | NDCG@3: 0.0403
+2025-05-20 17:04:11,737 - INFO - long_view  | AUC: 0.6145 | HR@3: 0.7203 | NDCG@3: 0.4041
+2025-05-20 17:04:11,750 - INFO - ✅ Best model updated and saved at epoch 3.
+2025-05-20 17:04:11,750 - INFO - 
+=== Epoch [4/50] ===
+2025-05-20 17:04:13,213 - INFO - [Epoch 4] Training Loss: 2.1408
+2025-05-20 17:04:18,442 - INFO - Validation Loss: 2.2155
+2025-05-20 17:04:18,442 - INFO - Overall AUC: 0.5759, HR@3: 0.3293, NDCG@3: 0.1978
+2025-05-20 17:04:18,442 - INFO - Per-Task Averages:
+2025-05-20 17:04:18,442 - INFO - click      | AUC: 0.6111 | HR@3: 0.8338 | NDCG@3: 0.5307
+2025-05-20 17:04:18,442 - INFO - like       | AUC: 0.5901 | HR@3: 0.2195 | NDCG@3: 0.1099
+2025-05-20 17:04:18,442 - INFO - follow     | AUC: 0.5077 | HR@3: 0.0243 | NDCG@3: 0.0190
+2025-05-20 17:04:18,442 - INFO - comment    | AUC: 0.5476 | HR@3: 0.0958 | NDCG@3: 0.0524
+2025-05-20 17:04:18,442 - INFO - forward    | AUC: 0.5765 | HR@3: 0.0688 | NDCG@3: 0.0521
+2025-05-20 17:04:18,443 - INFO - long_view  | AUC: 0.6222 | HR@3: 0.7336 | NDCG@3: 0.4226
+2025-05-20 17:04:18,457 - INFO - ✅ Best model updated and saved at epoch 4.
+2025-05-20 17:04:18,457 - INFO - 
+=== Epoch [5/50] ===
+2025-05-20 17:04:19,747 - INFO - [Epoch 5] Training Loss: 2.1447
+2025-05-20 17:04:24,963 - INFO - Validation Loss: 2.2155
+2025-05-20 17:04:24,963 - INFO - Overall AUC: 0.5713, HR@3: 0.3227, NDCG@3: 0.1984
+2025-05-20 17:04:24,963 - INFO - Per-Task Averages:
+2025-05-20 17:04:24,963 - INFO - click      | AUC: 0.6162 | HR@3: 0.8384 | NDCG@3: 0.5468
+2025-05-20 17:04:24,963 - INFO - like       | AUC: 0.5762 | HR@3: 0.2008 | NDCG@3: 0.1008
+2025-05-20 17:04:24,963 - INFO - follow     | AUC: 0.4905 | HR@3: 0.0174 | NDCG@3: 0.0139
+2025-05-20 17:04:24,963 - INFO - comment    | AUC: 0.5396 | HR@3: 0.0923 | NDCG@3: 0.0502
+2025-05-20 17:04:24,964 - INFO - forward    | AUC: 0.5758 | HR@3: 0.0427 | NDCG@3: 0.0390
+2025-05-20 17:04:24,964 - INFO - long_view  | AUC: 0.6296 | HR@3: 0.7450 | NDCG@3: 0.4399
+2025-05-20 17:04:24,968 - INFO - ✅ Best model updated and saved at epoch 5.
+2025-05-20 17:04:24,968 - INFO - 
+=== Epoch [6/50] ===
+2025-05-20 17:04:26,373 - INFO - [Epoch 6] Training Loss: 2.1290
+2025-05-20 17:04:31,582 - INFO - Validation Loss: 2.2157
+2025-05-20 17:04:31,582 - INFO - Overall AUC: 0.5668, HR@3: 0.3214, NDCG@3: 0.1987
+2025-05-20 17:04:31,582 - INFO - Per-Task Averages:
+2025-05-20 17:04:31,582 - INFO - click      | AUC: 0.6202 | HR@3: 0.8457 | NDCG@3: 0.5501
+2025-05-20 17:04:31,582 - INFO - like       | AUC: 0.5587 | HR@3: 0.1812 | NDCG@3: 0.0953
+2025-05-20 17:04:31,582 - INFO - follow     | AUC: 0.4768 | HR@3: 0.0104 | NDCG@3: 0.0104
+2025-05-20 17:04:31,582 - INFO - comment    | AUC: 0.5335 | HR@3: 0.0874 | NDCG@3: 0.0483
+2025-05-20 17:04:31,582 - INFO - forward    | AUC: 0.5758 | HR@3: 0.0427 | NDCG@3: 0.0390
+2025-05-20 17:04:31,582 - INFO - long_view  | AUC: 0.6356 | HR@3: 0.7612 | NDCG@3: 0.4494
+2025-05-20 17:04:31,590 - INFO - ✅ Best model updated and saved at epoch 6.
+2025-05-20 17:04:31,590 - INFO - 
+=== Epoch [7/50] ===
+2025-05-20 17:04:32,888 - INFO - [Epoch 7] Training Loss: 2.1379
+2025-05-20 17:04:38,271 - INFO - Validation Loss: 2.2159
+2025-05-20 17:04:38,271 - INFO - Overall AUC: 0.5635, HR@3: 0.3225, NDCG@3: 0.2000
+2025-05-20 17:04:38,271 - INFO - Per-Task Averages:
+2025-05-20 17:04:38,271 - INFO - click      | AUC: 0.6231 | HR@3: 0.8471 | NDCG@3: 0.5549
+2025-05-20 17:04:38,271 - INFO - like       | AUC: 0.5457 | HR@3: 0.1787 | NDCG@3: 0.0914
+2025-05-20 17:04:38,271 - INFO - follow     | AUC: 0.4681 | HR@3: 0.0104 | NDCG@3: 0.0104
+2025-05-20 17:04:38,271 - INFO - comment    | AUC: 0.5279 | HR@3: 0.0927 | NDCG@3: 0.0477
+2025-05-20 17:04:38,271 - INFO - forward    | AUC: 0.5762 | HR@3: 0.0427 | NDCG@3: 0.0390
+2025-05-20 17:04:38,271 - INFO - long_view  | AUC: 0.6399 | HR@3: 0.7634 | NDCG@3: 0.4564
+2025-05-20 17:04:38,276 - INFO - ✅ Best model updated and saved at epoch 7.
+2025-05-20 17:04:38,277 - INFO - 
+=== Epoch [8/50] ===
+2025-05-20 17:04:39,575 - INFO - [Epoch 8] Training Loss: 2.1309
+2025-05-20 17:04:44,815 - INFO - Validation Loss: 2.2161
+2025-05-20 17:04:44,815 - INFO - Overall AUC: 0.5626, HR@3: 0.3195, NDCG@3: 0.1987
+2025-05-20 17:04:44,815 - INFO - Per-Task Averages:
+2025-05-20 17:04:44,815 - INFO - click      | AUC: 0.6244 | HR@3: 0.8459 | NDCG@3: 0.5550
+2025-05-20 17:04:44,815 - INFO - like       | AUC: 0.5393 | HR@3: 0.1694 | NDCG@3: 0.0868
+2025-05-20 17:04:44,815 - INFO - follow     | AUC: 0.4676 | HR@3: 0.0104 | NDCG@3: 0.0104
+2025-05-20 17:04:44,815 - INFO - comment    | AUC: 0.5253 | HR@3: 0.0731 | NDCG@3: 0.0373
+2025-05-20 17:04:44,815 - INFO - forward    | AUC: 0.5778 | HR@3: 0.0565 | NDCG@3: 0.0459
+2025-05-20 17:04:44,815 - INFO - long_view  | AUC: 0.6413 | HR@3: 0.7618 | NDCG@3: 0.4564
+2025-05-20 17:04:44,824 - INFO - ✅ Best model updated and saved at epoch 8.
+2025-05-20 17:04:44,824 - INFO - 
+=== Epoch [9/50] ===
+2025-05-20 17:04:46,110 - INFO - [Epoch 9] Training Loss: 2.1159
+2025-05-20 17:04:51,495 - INFO - Validation Loss: 2.2162
+2025-05-20 17:04:51,495 - INFO - Overall AUC: 0.5639, HR@3: 0.3278, NDCG@3: 0.2021
+2025-05-20 17:04:51,495 - INFO - Per-Task Averages:
+2025-05-20 17:04:51,495 - INFO - click      | AUC: 0.6245 | HR@3: 0.8453 | NDCG@3: 0.5560
+2025-05-20 17:04:51,495 - INFO - like       | AUC: 0.5398 | HR@3: 0.1767 | NDCG@3: 0.0887
+2025-05-20 17:04:51,495 - INFO - follow     | AUC: 0.4716 | HR@3: 0.0104 | NDCG@3: 0.0104
+2025-05-20 17:04:51,495 - INFO - comment    | AUC: 0.5251 | HR@3: 0.0927 | NDCG@3: 0.0458
+2025-05-20 17:04:51,495 - INFO - forward    | AUC: 0.5814 | HR@3: 0.0758 | NDCG@3: 0.0555
+2025-05-20 17:04:51,495 - INFO - long_view  | AUC: 0.6410 | HR@3: 0.7657 | NDCG@3: 0.4560
+2025-05-20 17:04:51,501 - INFO - ✅ Best model updated and saved at epoch 9.
+2025-05-20 17:04:51,501 - INFO - 
+=== Epoch [10/50] ===
+2025-05-20 17:04:52,812 - INFO - [Epoch 10] Training Loss: 2.1248
+2025-05-20 17:04:58,072 - INFO - Validation Loss: 2.2162
+2025-05-20 17:04:58,072 - INFO - Overall AUC: 0.5650, HR@3: 0.3255, NDCG@3: 0.2011
+2025-05-20 17:04:58,072 - INFO - Per-Task Averages:
+2025-05-20 17:04:58,072 - INFO - click      | AUC: 0.6237 | HR@3: 0.8481 | NDCG@3: 0.5554
+2025-05-20 17:04:58,072 - INFO - like       | AUC: 0.5435 | HR@3: 0.1796 | NDCG@3: 0.0902
+2025-05-20 17:04:58,072 - INFO - follow     | AUC: 0.4768 | HR@3: 0.0104 | NDCG@3: 0.0104
+2025-05-20 17:04:58,072 - INFO - comment    | AUC: 0.5283 | HR@3: 0.0829 | NDCG@3: 0.0432
+2025-05-20 17:04:58,072 - INFO - forward    | AUC: 0.5779 | HR@3: 0.0662 | NDCG@3: 0.0525
+2025-05-20 17:04:58,072 - INFO - long_view  | AUC: 0.6398 | HR@3: 0.7661 | NDCG@3: 0.4551
+2025-05-20 17:04:58,072 - INFO - ⚠️ No improvement. Patience: 1/5
+2025-05-20 17:04:58,072 - INFO - 
+=== Epoch [11/50] ===
+2025-05-20 17:04:59,552 - INFO - [Epoch 11] Training Loss: 2.1431
+2025-05-20 17:05:04,789 - INFO - Validation Loss: 2.2161
+2025-05-20 17:05:04,790 - INFO - Overall AUC: 0.5660, HR@3: 0.3263, NDCG@3: 0.2011
+2025-05-20 17:05:04,790 - INFO - Per-Task Averages:
+2025-05-20 17:05:04,790 - INFO - click      | AUC: 0.6227 | HR@3: 0.8496 | NDCG@3: 0.5532
+2025-05-20 17:05:04,790 - INFO - like       | AUC: 0.5471 | HR@3: 0.1824 | NDCG@3: 0.0924
+2025-05-20 17:05:04,790 - INFO - follow     | AUC: 0.4804 | HR@3: 0.0104 | NDCG@3: 0.0104
+2025-05-20 17:05:04,790 - INFO - comment    | AUC: 0.5296 | HR@3: 0.0864 | NDCG@3: 0.0452
+2025-05-20 17:05:04,790 - INFO - forward    | AUC: 0.5777 | HR@3: 0.0662 | NDCG@3: 0.0525
+2025-05-20 17:05:04,790 - INFO - long_view  | AUC: 0.6385 | HR@3: 0.7628 | NDCG@3: 0.4525
+2025-05-20 17:05:04,790 - INFO - ⚠️ No improvement. Patience: 2/5
+2025-05-20 17:05:04,790 - INFO - 
+=== Epoch [12/50] ===
+2025-05-20 17:05:06,065 - INFO - [Epoch 12] Training Loss: 2.1574
+2025-05-20 17:05:11,289 - INFO - Validation Loss: 2.2161
+2025-05-20 17:05:11,289 - INFO - Overall AUC: 0.5667, HR@3: 0.3257, NDCG@3: 0.2001
+2025-05-20 17:05:11,289 - INFO - Per-Task Averages:
+2025-05-20 17:05:11,289 - INFO - click      | AUC: 0.6222 | HR@3: 0.8486 | NDCG@3: 0.5524
+2025-05-20 17:05:11,289 - INFO - like       | AUC: 0.5494 | HR@3: 0.1812 | NDCG@3: 0.0914
+2025-05-20 17:05:11,289 - INFO - follow     | AUC: 0.4825 | HR@3: 0.0104 | NDCG@3: 0.0104
+2025-05-20 17:05:11,289 - INFO - comment    | AUC: 0.5309 | HR@3: 0.0864 | NDCG@3: 0.0447
+2025-05-20 17:05:11,289 - INFO - forward    | AUC: 0.5776 | HR@3: 0.0662 | NDCG@3: 0.0507
+2025-05-20 17:05:11,289 - INFO - long_view  | AUC: 0.6378 | HR@3: 0.7618 | NDCG@3: 0.4506
+2025-05-20 17:05:11,289 - INFO - ⚠️ No improvement. Patience: 3/5
+2025-05-20 17:05:11,289 - INFO - 
+=== Epoch [13/50] ===
+2025-05-20 17:05:12,694 - INFO - [Epoch 13] Training Loss: 2.1336
+2025-05-20 17:05:17,907 - INFO - Validation Loss: 2.2161
+2025-05-20 17:05:17,907 - INFO - Overall AUC: 0.5671, HR@3: 0.3225, NDCG@3: 0.1991
+2025-05-20 17:05:17,907 - INFO - Per-Task Averages:
+2025-05-20 17:05:17,907 - INFO - click      | AUC: 0.6220 | HR@3: 0.8478 | NDCG@3: 0.5532
+2025-05-20 17:05:17,907 - INFO - like       | AUC: 0.5505 | HR@3: 0.1782 | NDCG@3: 0.0912
+2025-05-20 17:05:17,908 - INFO - follow     | AUC: 0.4833 | HR@3: 0.0104 | NDCG@3: 0.0104
+2025-05-20 17:05:17,908 - INFO - comment    | AUC: 0.5320 | HR@3: 0.0860 | NDCG@3: 0.0442
+2025-05-20 17:05:17,908 - INFO - forward    | AUC: 0.5774 | HR@3: 0.0523 | NDCG@3: 0.0438
+2025-05-20 17:05:17,908 - INFO - long_view  | AUC: 0.6375 | HR@3: 0.7605 | NDCG@3: 0.4519
+2025-05-20 17:05:17,908 - INFO - ⚠️ No improvement. Patience: 4/5
+2025-05-20 17:05:17,908 - INFO - 
+=== Epoch [14/50] ===
+2025-05-20 17:05:19,192 - INFO - [Epoch 14] Training Loss: 2.1365
+2025-05-20 17:05:24,428 - INFO - Validation Loss: 2.2160
+2025-05-20 17:05:24,428 - INFO - Overall AUC: 0.5670, HR@3: 0.3205, NDCG@3: 0.1981
+2025-05-20 17:05:24,428 - INFO - Per-Task Averages:
+2025-05-20 17:05:24,428 - INFO - click      | AUC: 0.6221 | HR@3: 0.8468 | NDCG@3: 0.5529
+2025-05-20 17:05:24,428 - INFO - like       | AUC: 0.5506 | HR@3: 0.1795 | NDCG@3: 0.0918
+2025-05-20 17:05:24,428 - INFO - follow     | AUC: 0.4832 | HR@3: 0.0104 | NDCG@3: 0.0104
+2025-05-20 17:05:24,428 - INFO - comment    | AUC: 0.5319 | HR@3: 0.0825 | NDCG@3: 0.0431
+2025-05-20 17:05:24,428 - INFO - forward    | AUC: 0.5766 | HR@3: 0.0427 | NDCG@3: 0.0390
+2025-05-20 17:05:24,428 - INFO - long_view  | AUC: 0.6376 | HR@3: 0.7610 | NDCG@3: 0.4517
+2025-05-20 17:05:24,428 - INFO - ⚠️ No improvement. Patience: 5/5
+2025-05-20 17:05:24,428 - INFO - ⏹️ Early stopping triggered.
+2025-05-20 17:05:24,428 - INFO - 🏁 Training complete. Loading best model from epoch 9...
+2025-05-20 17:05:35,866 - INFO - ✅ Test evaluate Loss: 2.1204
+2025-05-20 17:05:35,866 - INFO - ✅ Test AUC: 0.5579, HR@3: 0.3447, NDCG@3: 0.2056
+2025-05-20 17:05:35,866 - INFO - Per-Task Averages:
+2025-05-20 17:05:35,866 - INFO - ✅ Test click      | AUC: 0.6210 | HR@3: 0.8391 | NDCG@3: 0.5461
+2025-05-20 17:05:35,866 - INFO - ✅ Test like       | AUC: 0.5427 | HR@3: 0.2228 | NDCG@3: 0.1113
+2025-05-20 17:05:35,866 - INFO - ✅ Test follow     | AUC: 0.4640 | HR@3: 0.0289 | NDCG@3: 0.0130
+2025-05-20 17:05:35,866 - INFO - ✅ Test comment    | AUC: 0.5669 | HR@3: 0.1319 | NDCG@3: 0.0726
+2025-05-20 17:05:35,866 - INFO - ✅ Test forward    | AUC: 0.5092 | HR@3: 0.0854 | NDCG@3: 0.0455
+2025-05-20 17:05:35,866 - INFO - ✅ Test long_view  | AUC: 0.6434 | HR@3: 0.7598 | NDCG@3: 0.4452

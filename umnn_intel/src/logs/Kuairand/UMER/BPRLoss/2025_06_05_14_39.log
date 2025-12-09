@@ -1,0 +1,32 @@
+2025-06-05 14:39:54,284 - INFO - ==================================================
+2025-06-05 14:39:54,285 - INFO - Training Configuration:
+2025-06-05 14:39:54,285 - INFO - Device           : cuda
+2025-06-05 14:39:54,285 - INFO - Dataset          : Kuairand
+2025-06-05 14:39:54,285 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-06-05 14:39:54,285 - INFO - Model            : UMER
+2025-06-05 14:39:54,285 - INFO - Loss Function    : BPRLoss
+2025-06-05 14:39:54,285 - INFO - Batch Size       : 512
+2025-06-05 14:39:54,285 - INFO - Learning Rate    : 0.001
+2025-06-05 14:39:54,285 - INFO - Weight Decay     : 3e-05
+2025-06-05 14:39:54,285 - INFO - Epochs           : 100
+2025-06-05 14:39:54,285 - INFO - Patience         : 10
+2025-06-05 14:39:54,285 - INFO - Save Path        : checkpoint/Kuairand/UMER/BPRLoss/2025-06-05-14-39/best_model.pth
+2025-06-05 14:39:54,285 - INFO - Log File         : ./logs/Kuairand/UMER/BPRLoss/2025_06_05_14_39.log
+2025-06-05 14:39:54,285 - INFO - UMNN transformed         : True
+2025-06-05 14:39:54,285 - INFO - ==================================================
+2025-06-05 14:40:04,734 - INFO - 
+=== Epoch [1/100] ===
+2025-06-05 14:40:23,439 - INFO - [Epoch 1] Training Loss: 0.7336 UMNN Loss: 0.0528
+2025-06-05 14:40:31,758 - INFO - Validation Loss: 0.6531
+2025-06-05 14:40:31,758 - INFO - Overall AUC: 0.5712 | HR@3: 0.3297, NDCG@3: 0.2028 | HR@5: 0.4017, NDCG@5: 0.2133 | HR@10: 0.5142, NDCG@10: 0.2378
+2025-06-05 14:40:31,758 - INFO - Per-Task Averages:
+2025-06-05 14:40:31,759 - INFO - click      | AUC: 0.6096 | HR@3: 0.8530, NDCG@3: 0.5647 | HR@5: 0.9383, NDCG@5: 0.5687 | HR@10: 0.9881, NDCG@10: 0.5742
+2025-06-05 14:40:31,759 - INFO - like       | AUC: 0.5847 | HR@3: 0.2057, NDCG@3: 0.1106 | HR@5: 0.3095, NDCG@5: 0.1301 | HR@10: 0.4644, NDCG@10: 0.1639
+2025-06-05 14:40:31,759 - INFO - follow     | AUC: 0.5296 | HR@3: 0.0278, NDCG@3: 0.0169 | HR@5: 0.0501, NDCG@5: 0.0261 | HR@10: 0.1652, NDCG@10: 0.0600
+2025-06-05 14:40:31,759 - INFO - comment    | AUC: 0.5079 | HR@3: 0.0548, NDCG@3: 0.0264 | HR@5: 0.1185, NDCG@5: 0.0389 | HR@10: 0.2375, NDCG@10: 0.0678
+2025-06-05 14:40:31,759 - INFO - forward    | AUC: 0.6000 | HR@3: 0.0592, NDCG@3: 0.0343 | HR@5: 0.1036, NDCG@5: 0.0520 | HR@10: 0.2611, NDCG@10: 0.0959
+2025-06-05 14:40:31,759 - INFO - long_view  | AUC: 0.5956 | HR@3: 0.7773, NDCG@3: 0.4642 | HR@5: 0.8905, NDCG@5: 0.4641 | HR@10: 0.9691, NDCG@10: 0.4651
+2025-06-05 14:40:35,877 - INFO - ✅ Best model updated and saved at epoch 1.
+2025-06-05 14:40:35,878 - INFO - 
+=== Epoch [2/100] ===
+2025-06-05 14:40:54,845 - INFO - [Epoch 2] Training Loss: 0.6715 UMNN Loss: 0.0267

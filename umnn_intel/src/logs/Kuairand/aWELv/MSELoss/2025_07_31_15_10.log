@@ -1,0 +1,37 @@
+2025-07-31 15:10:09,218 - INFO - ==================================================
+2025-07-31 15:10:09,218 - INFO - Training Configuration:
+2025-07-31 15:10:09,218 - INFO - Device           : cuda
+2025-07-31 15:10:09,218 - INFO - Dataset          : Kuairand
+2025-07-31 15:10:09,218 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-07-31 15:10:09,218 - INFO - Model            : aWELv
+2025-07-31 15:10:09,219 - INFO - Loss Function    : MSELoss
+2025-07-31 15:10:09,219 - INFO - Batch Size       : 512
+2025-07-31 15:10:09,219 - INFO - Learning Rate    : 0.001
+2025-07-31 15:10:09,219 - INFO - Weight Decay     : 3e-05
+2025-07-31 15:10:09,219 - INFO - Epochs           : 100
+2025-07-31 15:10:09,219 - INFO - Patience         : 10
+2025-07-31 15:10:09,219 - INFO - Save Path        : checkpoint/Kuairand/aWELv/MSELoss/2025-07-31-15-10/best_model.pth
+2025-07-31 15:10:09,219 - INFO - Log File         : ./logs/Kuairand/aWELv/MSELoss/2025_07_31_15_10.log
+2025-07-31 15:10:09,219 - INFO - UMNN transformed         : False
+2025-07-31 15:10:09,219 - INFO - ==================================================
+2025-07-31 15:10:18,666 - INFO - 
+=== Epoch [1/100] ===
+2025-07-31 15:10:43,767 - INFO - ==================================================
+2025-07-31 15:10:43,770 - INFO - Training Configuration:
+2025-07-31 15:10:43,770 - INFO - Device           : cuda
+2025-07-31 15:10:43,770 - INFO - Dataset          : Kuairand
+2025-07-31 15:10:43,770 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-07-31 15:10:43,770 - INFO - Model            : aWELv
+2025-07-31 15:10:43,770 - INFO - Loss Function    : MSELoss
+2025-07-31 15:10:43,770 - INFO - Batch Size       : 512
+2025-07-31 15:10:43,770 - INFO - Learning Rate    : 0.001
+2025-07-31 15:10:43,770 - INFO - Weight Decay     : 3e-05
+2025-07-31 15:10:43,770 - INFO - Epochs           : 100
+2025-07-31 15:10:43,770 - INFO - Patience         : 10
+2025-07-31 15:10:43,770 - INFO - Save Path        : checkpoint/Kuairand/aWELv/MSELoss/2025-07-31-15-10/best_model.pth
+2025-07-31 15:10:43,770 - INFO - Log File         : ./logs/Kuairand/aWELv/MSELoss/2025_07_31_15_10.log
+2025-07-31 15:10:43,770 - INFO - UMNN transformed         : False
+2025-07-31 15:10:43,770 - INFO - ==================================================
+2025-07-31 15:10:53,103 - INFO - 
+=== Epoch [1/100] ===
+2025-07-31 15:10:53,809 - INFO - [Epoch 1] Training Loss: 6.1046 UMNN Loss: 0.0000

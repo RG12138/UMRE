@@ -1,0 +1,32 @@
+2025-06-05 14:24:46,987 - INFO - ==================================================
+2025-06-05 14:24:46,987 - INFO - Training Configuration:
+2025-06-05 14:24:46,987 - INFO - Device           : cuda
+2025-06-05 14:24:46,987 - INFO - Dataset          : Kuairand
+2025-06-05 14:24:46,988 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-06-05 14:24:46,988 - INFO - Model            : MLP
+2025-06-05 14:24:46,988 - INFO - Loss Function    : BPRLoss
+2025-06-05 14:24:46,990 - INFO - Batch Size       : 512
+2025-06-05 14:24:46,990 - INFO - Learning Rate    : 0.001
+2025-06-05 14:24:46,990 - INFO - Weight Decay     : 3e-05
+2025-06-05 14:24:46,990 - INFO - Epochs           : 100
+2025-06-05 14:24:46,990 - INFO - Patience         : 10
+2025-06-05 14:24:46,991 - INFO - Save Path        : checkpoint/Kuairand/MLP/BPRLoss/2025-06-05-14-24/best_model.pth
+2025-06-05 14:24:46,991 - INFO - Log File         : ./logs/Kuairand/MLP/BPRLoss/2025_06_05_14_24.log
+2025-06-05 14:24:46,991 - INFO - UMNN transformed         : False
+2025-06-05 14:24:46,991 - INFO - ==================================================
+2025-06-05 14:24:50,516 - INFO - ==================================================
+2025-06-05 14:24:50,516 - INFO - Training Configuration:
+2025-06-05 14:24:50,516 - INFO - Device           : cuda
+2025-06-05 14:24:50,516 - INFO - Dataset          : Kuairand
+2025-06-05 14:24:50,516 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-06-05 14:24:50,516 - INFO - Model            : MLP
+2025-06-05 14:24:50,516 - INFO - Loss Function    : BPRLoss
+2025-06-05 14:24:50,516 - INFO - Batch Size       : 512
+2025-06-05 14:24:50,516 - INFO - Learning Rate    : 0.001
+2025-06-05 14:24:50,517 - INFO - Weight Decay     : 3e-05
+2025-06-05 14:24:50,517 - INFO - Epochs           : 100
+2025-06-05 14:24:50,517 - INFO - Patience         : 10
+2025-06-05 14:24:50,517 - INFO - Save Path        : checkpoint/Kuairand/MLP/BPRLoss/2025-06-05-14-24/best_model.pth
+2025-06-05 14:24:50,517 - INFO - Log File         : ./logs/Kuairand/MLP/BPRLoss/2025_06_05_14_24.log
+2025-06-05 14:24:50,517 - INFO - UMNN transformed         : True
+2025-06-05 14:24:50,517 - INFO - ==================================================

@@ -1,0 +1,49 @@
+2025-05-27 11:56:01,418 - INFO - ==================================================
+2025-05-27 11:56:01,418 - INFO - Training Configuration:
+2025-05-27 11:56:01,418 - INFO - Device           : cuda
+2025-05-27 11:56:01,418 - INFO - Dataset          : Kuairand
+2025-05-27 11:56:01,418 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-05-27 11:56:01,418 - INFO - Model            : UMER
+2025-05-27 11:56:01,418 - INFO - Loss Function    : BCELoss
+2025-05-27 11:56:01,418 - INFO - Batch Size       : 512
+2025-05-27 11:56:01,418 - INFO - Learning Rate    : 0.01
+2025-05-27 11:56:01,418 - INFO - Weight Decay     : 0.0003
+2025-05-27 11:56:01,418 - INFO - Epochs           : 100
+2025-05-27 11:56:01,418 - INFO - Patience         : 10
+2025-05-27 11:56:01,418 - INFO - Save Path        : checkpoint/Kuairand/UMER/BCELoss/2025-05-27-11-56/best_model.pth
+2025-05-27 11:56:01,418 - INFO - Log File         : ./logs/Kuairand/UMER/BCELoss/2025_05_27_11_56.log
+2025-05-27 11:56:01,418 - INFO - ==================================================
+2025-05-27 11:56:38,745 - INFO - ==================================================
+2025-05-27 11:56:38,745 - INFO - Training Configuration:
+2025-05-27 11:56:38,745 - INFO - Device           : cuda
+2025-05-27 11:56:38,745 - INFO - Dataset          : Kuairand
+2025-05-27 11:56:38,745 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-05-27 11:56:38,745 - INFO - Model            : UMER
+2025-05-27 11:56:38,745 - INFO - Loss Function    : BCELoss
+2025-05-27 11:56:38,745 - INFO - Batch Size       : 512
+2025-05-27 11:56:38,745 - INFO - Learning Rate    : 0.01
+2025-05-27 11:56:38,745 - INFO - Weight Decay     : 0.0003
+2025-05-27 11:56:38,745 - INFO - Epochs           : 100
+2025-05-27 11:56:38,745 - INFO - Patience         : 10
+2025-05-27 11:56:38,745 - INFO - Save Path        : checkpoint/Kuairand/UMER/BCELoss/2025-05-27-11-56/best_model.pth
+2025-05-27 11:56:38,745 - INFO - Log File         : ./logs/Kuairand/UMER/BCELoss/2025_05_27_11_56.log
+2025-05-27 11:56:38,745 - INFO - ==================================================
+2025-05-27 11:56:48,122 - INFO - 
+=== Epoch [1/100] ===
+2025-05-27 11:56:56,117 - INFO - ==================================================
+2025-05-27 11:56:56,121 - INFO - Training Configuration:
+2025-05-27 11:56:56,121 - INFO - Device           : cuda
+2025-05-27 11:56:56,121 - INFO - Dataset          : Kuairand
+2025-05-27 11:56:56,121 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-05-27 11:56:56,121 - INFO - Model            : UMER
+2025-05-27 11:56:56,121 - INFO - Loss Function    : BCELoss
+2025-05-27 11:56:56,121 - INFO - Batch Size       : 512
+2025-05-27 11:56:56,121 - INFO - Learning Rate    : 0.01
+2025-05-27 11:56:56,121 - INFO - Weight Decay     : 0.0003
+2025-05-27 11:56:56,121 - INFO - Epochs           : 100
+2025-05-27 11:56:56,121 - INFO - Patience         : 10
+2025-05-27 11:56:56,121 - INFO - Save Path        : checkpoint/Kuairand/UMER/BCELoss/2025-05-27-11-56/best_model.pth
+2025-05-27 11:56:56,121 - INFO - Log File         : ./logs/Kuairand/UMER/BCELoss/2025_05_27_11_56.log
+2025-05-27 11:56:56,121 - INFO - ==================================================
+2025-05-27 11:57:05,604 - INFO - 
+=== Epoch [1/100] ===

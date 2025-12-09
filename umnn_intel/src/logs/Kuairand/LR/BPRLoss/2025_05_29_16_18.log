@@ -1,0 +1,30 @@
+2025-05-29 16:18:07,949 - INFO - ==================================================
+2025-05-29 16:18:07,949 - INFO - Training Configuration:
+2025-05-29 16:18:07,949 - INFO - Device           : cuda
+2025-05-29 16:18:07,950 - INFO - Dataset          : Kuairand
+2025-05-29 16:18:07,950 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-05-29 16:18:07,950 - INFO - Model            : LR
+2025-05-29 16:18:07,950 - INFO - Loss Function    : BPRLoss
+2025-05-29 16:18:07,950 - INFO - Batch Size       : 512
+2025-05-29 16:18:07,950 - INFO - Learning Rate    : 0.001
+2025-05-29 16:18:07,950 - INFO - Weight Decay     : 3e-05
+2025-05-29 16:18:07,950 - INFO - Epochs           : 100
+2025-05-29 16:18:07,950 - INFO - Patience         : 10
+2025-05-29 16:18:07,950 - INFO - Save Path        : checkpoint/Kuairand/LR/BPRLoss/2025-05-29-16-18/best_model.pth
+2025-05-29 16:18:07,950 - INFO - Log File         : ./logs/Kuairand/LR/BPRLoss/2025_05_29_16_18.log
+2025-05-29 16:18:07,950 - INFO - ==================================================
+2025-05-29 16:18:59,433 - INFO - ==================================================
+2025-05-29 16:18:59,433 - INFO - Training Configuration:
+2025-05-29 16:18:59,433 - INFO - Device           : cuda
+2025-05-29 16:18:59,433 - INFO - Dataset          : Kuairand
+2025-05-29 16:18:59,433 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-05-29 16:18:59,433 - INFO - Model            : LR
+2025-05-29 16:18:59,434 - INFO - Loss Function    : BPRLoss
+2025-05-29 16:18:59,434 - INFO - Batch Size       : 512
+2025-05-29 16:18:59,434 - INFO - Learning Rate    : 0.001
+2025-05-29 16:18:59,434 - INFO - Weight Decay     : 3e-05
+2025-05-29 16:18:59,434 - INFO - Epochs           : 100
+2025-05-29 16:18:59,434 - INFO - Patience         : 10
+2025-05-29 16:18:59,434 - INFO - Save Path        : checkpoint/Kuairand/LR/BPRLoss/2025-05-29-16-18/best_model.pth
+2025-05-29 16:18:59,434 - INFO - Log File         : ./logs/Kuairand/LR/BPRLoss/2025_05_29_16_18.log
+2025-05-29 16:18:59,434 - INFO - ==================================================

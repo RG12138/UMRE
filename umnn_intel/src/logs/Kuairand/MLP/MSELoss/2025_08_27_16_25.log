@@ -1,0 +1,19 @@
+2025-08-27 16:25:10,328 - INFO - ==================================================
+2025-08-27 16:25:10,328 - INFO - Training Configuration:
+2025-08-27 16:25:10,328 - INFO - Device           : cuda
+2025-08-27 16:25:10,328 - INFO - Dataset          : Kuairand
+2025-08-27 16:25:10,328 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-08-27 16:25:10,328 - INFO - Model            : MLP
+2025-08-27 16:25:10,328 - INFO - Loss Function    : MSELoss
+2025-08-27 16:25:10,328 - INFO - Batch Size       : 512
+2025-08-27 16:25:10,329 - INFO - Learning Rate    : 0.001
+2025-08-27 16:25:10,329 - INFO - Weight Decay     : 3e-05
+2025-08-27 16:25:10,329 - INFO - Epochs           : 100
+2025-08-27 16:25:10,329 - INFO - Patience         : 10
+2025-08-27 16:25:10,329 - INFO - Save Path        : checkpoint/Kuairand/MLP/MSELoss/2025-08-27-16-25/best_model.pth
+2025-08-27 16:25:10,329 - INFO - Log File         : ./logs/Kuairand/MLP/MSELoss/2025_08_27_16_25.log
+2025-08-27 16:25:10,329 - INFO - UMNN transformed         : True
+2025-08-27 16:25:10,329 - INFO - ==================================================
+2025-08-27 16:25:15,526 - INFO - 
+=== Epoch [1/100] ===
+2025-08-27 16:25:36,142 - INFO - [Epoch 1] Training Loss: 635.2258 UMNN Loss: 0.1143

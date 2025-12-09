@@ -1,0 +1,32 @@
+2025-07-21 21:30:05,756 - INFO - ==================================================
+2025-07-21 21:30:05,757 - INFO - Training Configuration:
+2025-07-21 21:30:05,757 - INFO - Device           : cuda
+2025-07-21 21:30:05,757 - INFO - Dataset          : Kuairand
+2025-07-21 21:30:05,757 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-07-21 21:30:05,757 - INFO - Model            : LR
+2025-07-21 21:30:05,757 - INFO - Loss Function    : MSELoss
+2025-07-21 21:30:05,757 - INFO - Batch Size       : 512
+2025-07-21 21:30:05,757 - INFO - Learning Rate    : 0.001
+2025-07-21 21:30:05,757 - INFO - Weight Decay     : 3e-05
+2025-07-21 21:30:05,757 - INFO - Epochs           : 100
+2025-07-21 21:30:05,757 - INFO - Patience         : 10
+2025-07-21 21:30:05,757 - INFO - Save Path        : checkpoint/Kuairand/LR/MSELoss/2025-07-21-21-30/best_model.pth
+2025-07-21 21:30:05,757 - INFO - Log File         : ./logs/Kuairand/LR/MSELoss/2025_07_21_21_30.log
+2025-07-21 21:30:05,757 - INFO - UMNN transformed         : False
+2025-07-21 21:30:05,757 - INFO - ==================================================
+2025-07-21 21:30:15,063 - INFO - 
+=== Epoch [1/100] ===
+2025-07-21 21:30:15,747 - INFO - [Epoch 1] Training Loss: 6.3390 UMNN Loss: 0.0000
+2025-07-21 21:30:21,257 - INFO - Validation Loss: 6.5617
+2025-07-21 21:30:21,257 - INFO - Overall AUC: 0.4936 | HR@3: 0.2828, NDCG@3: 0.1721 | HR@5: 0.3578, NDCG@5: 0.1801 | HR@10: 0.4882, NDCG@10: 0.2009
+2025-07-21 21:30:21,257 - INFO - Per-Task Averages:
+2025-07-21 21:30:21,257 - INFO - click      | AUC: 0.4352 | HR@3: 0.6744, NDCG@3: 0.4305 | HR@5: 0.8011, NDCG@5: 0.4255 | HR@10: 0.9325, NDCG@10: 0.4290
+2025-07-21 21:30:21,257 - INFO - like       | AUC: 0.5696 | HR@3: 0.2046, NDCG@3: 0.1134 | HR@5: 0.2682, NDCG@5: 0.1247 | HR@10: 0.4175, NDCG@10: 0.1632
+2025-07-21 21:30:21,257 - INFO - follow     | AUC: 0.5795 | HR@3: 0.1280, NDCG@3: 0.0718 | HR@5: 0.1974, NDCG@5: 0.1042 | HR@10: 0.3492, NDCG@10: 0.1437
+2025-07-21 21:30:21,257 - INFO - comment    | AUC: 0.4708 | HR@3: 0.0507, NDCG@3: 0.0264 | HR@5: 0.1000, NDCG@5: 0.0411 | HR@10: 0.2283, NDCG@10: 0.0672
+2025-07-21 21:30:21,257 - INFO - forward    | AUC: 0.4486 | HR@3: 0.0139, NDCG@3: 0.0051 | HR@5: 0.0304, NDCG@5: 0.0096 | HR@10: 0.0967, NDCG@10: 0.0298
+2025-07-21 21:30:21,257 - INFO - long_view  | AUC: 0.4580 | HR@3: 0.6255, NDCG@3: 0.3854 | HR@5: 0.7498, NDCG@5: 0.3752 | HR@10: 0.9050, NDCG@10: 0.3727
+2025-07-21 21:30:21,865 - INFO - ✅ Best model updated and saved at epoch 1.
+2025-07-21 21:30:21,866 - INFO - 
+=== Epoch [2/100] ===
+2025-07-21 21:30:22,526 - INFO - [Epoch 2] Training Loss: 6.3275 UMNN Loss: 0.0000

@@ -1,0 +1,16 @@
+2025-08-27 20:15:48,649 - INFO - ==================================================
+2025-08-27 20:15:48,649 - INFO - Training Configuration:
+2025-08-27 20:15:48,649 - INFO - Device           : cuda
+2025-08-27 20:15:48,649 - INFO - Dataset          : Kuairand
+2025-08-27 20:15:48,649 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-08-27 20:15:48,649 - INFO - Model            : UMER
+2025-08-27 20:15:48,649 - INFO - Loss Function    : MSELoss
+2025-08-27 20:15:48,649 - INFO - Batch Size       : 512
+2025-08-27 20:15:48,649 - INFO - Learning Rate    : 0.001
+2025-08-27 20:15:48,649 - INFO - Weight Decay     : 3e-05
+2025-08-27 20:15:48,649 - INFO - Epochs           : 100
+2025-08-27 20:15:48,650 - INFO - Patience         : 10
+2025-08-27 20:15:48,650 - INFO - Save Path        : checkpoint/Kuairand/UMER/MSELoss/2025-08-27-20-15/best_model.pth
+2025-08-27 20:15:48,650 - INFO - Log File         : ./logs/Kuairand/UMER/MSELoss/2025_08_27_20_15.log
+2025-08-27 20:15:48,650 - INFO - UMNN transformed         : True
+2025-08-27 20:15:48,650 - INFO - ==================================================

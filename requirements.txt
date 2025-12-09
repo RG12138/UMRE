@@ -1,0 +1,8 @@
+numpy==1.23.5
+pandas==1.3.5
+pygad==2.19.2          # 保持原版本（兼容）
+rich==13.3.4           # 保持原版本（兼容）
+scikit-learn==1.2.2    # 保持原版本（兼容）
+scipy==1.9.3
+torch==1.12.1          # 兼容 Python 3.9，可与 CUDA 11.3 配合
+tqdm==4.64.1

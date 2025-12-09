@@ -1,0 +1,16 @@
+2025-06-05 19:03:13,103 - INFO - ==================================================
+2025-06-05 19:03:13,103 - INFO - Training Configuration:
+2025-06-05 19:03:13,103 - INFO - Device           : cuda
+2025-06-05 19:03:13,103 - INFO - Dataset          : Kuairand
+2025-06-05 19:03:13,103 - INFO - Data Path        : /home/xuzhengrui/data/KuaiRand-1K/data
+2025-06-05 19:03:13,103 - INFO - Model            : UMER
+2025-06-05 19:03:13,103 - INFO - Loss Function    : BPRLoss
+2025-06-05 19:03:13,103 - INFO - Batch Size       : 512
+2025-06-05 19:03:13,103 - INFO - Learning Rate    : 0.001
+2025-06-05 19:03:13,103 - INFO - Weight Decay     : 3e-05
+2025-06-05 19:03:13,103 - INFO - Epochs           : 100
+2025-06-05 19:03:13,103 - INFO - Patience         : 10
+2025-06-05 19:03:13,103 - INFO - Save Path        : checkpoint/Kuairand/UMER/BPRLoss/2025-06-05-19-03/best_model.pth
+2025-06-05 19:03:13,103 - INFO - Log File         : ./logs/Kuairand/UMER/BPRLoss/2025_06_05_19_03.log
+2025-06-05 19:03:13,103 - INFO - UMNN transformed         : True
+2025-06-05 19:03:13,103 - INFO - ==================================================
